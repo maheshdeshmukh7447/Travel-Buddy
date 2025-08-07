@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Buddy</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">    
+</head>
+
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <img src="logo.png" alt="logo">
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Service</a></li>
+                    <!-- <li><a href="#">Design</a></li> -->
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="logIn.html">Login/Signup</a></li>
+                </ul>
+            </div>
+            <!-- <div class="search">
+                <input class="srch" type="search" name="" placeholder="Type to text">
+                <a href="#"><button class="btn">search</button></a>
+            </div> -->
+        </div>
+        <div class="container">
+            <div class="dialo" >
+                <div class="cont" >
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid nihil ea reiciendis dicta ipsa
+                        expedita temporibus, molestiae nam veniam maiores suscipit eaque. Quaerat, ut odio?</p>
+                </div>
+            </div>
+            <section class="firstsection">
+                <div class="left">
+                    <h2>Maharastra Special Places</h2>
+                    <div class="boxes" data-scroll-container>
+                        <div class="box1" data-scroll >
+                            <img  data-scroll data-scroll-speed="4" src="Fort.jpg" alt="Fort">
+                            <p style="margin-left: 7px;">Forts...</p>
+                            <button>Explore</button>
+                        </div>
+                        <div class="box2" data-scroll >
+                            <img  data-scroll data-scroll-speed="-1" src="Shakti Peeth.jpg" alt="Shakti_Peeth">
+                            <p style="margin-left: 7px;">Shakti Peeth...</p>
+                            <button>Explore</button>
+                        </div>
+                        <div class="box3" data-scroll>
+                            <img  data-scroll data-scroll-speed="-1" src="Jyotirlinga.jpg" alt="Jyotirlinga">
+                            <p style="margin-left: 7px;">Jyotirlinga...</p>
+                            <button>Explore</button>
+                        </div>
+                        <div class="box4" data-scroll>
+                            <img  data-scroll data-scroll-speed="-1" src="Ashtavinayak.jpg" alt="Ashtavinayak">
+                            <p style="margin-left: 7px;">Ashtavinayaks...</p>
+                            <button>Explore</button>
+                        </div>
+                        <div class="box5" data-scroll >
+                            <img  data-scroll data-scroll-speed="-1" src="Naturespots.jpg" alt="Fort">
+                            <p style="margin-left: 7px;">Natural Places...</p>
+                            <button>Explore</button>
+                        </div>
+                        <div class="box6" >
+                            <img data-scroll data-scroll-speed="-1" src="OtherTemoles.webp" alt="abc">
+                            <p style="margin-left: 7px;">Popular Temples...</p>
+                            <button>Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="right">
+                    <div class="frm">
+                        <h2>Fill Up Form</h2>
+                        <div class="fm">
+
+                            <div class="stdest">
+                                <input type="text" id="stdest" placeholder="Going From" required>
+                                <i class="fa-solid fa-microphone"></i>
+
+                            </div>
+                            <!-- <label for="stdest"></label>
+                            <br><br> -->
+                            <br>
+                            <div class="endest">
+                                <input type="text" id="endest" placeholder="Going To" required>
+                                <i class="fa-solid fa-microphone "></i>
+                                <i class="fa-solid fa-image "></i>
+                            </div>
+                            <br>
+                            <input type="date" id="date" style="width: 127px;height: 30px;" required>
+                            <br>
+                            <button>Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
